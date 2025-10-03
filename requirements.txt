@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+httpx
+python-dotenv
+starlette
+orjson
+limits
+aiolimiter
+websockets
+loguru
+livekit-agents
+livekit-agents[deepgram,silero,openai,elevenlabs,sarvam]
+aiohttp
+av
